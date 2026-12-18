@@ -1,84 +1,107 @@
 <p align="center">
-  <img src="./assets/cyberpunk-neon.svg" alt="WILLIAN_S — cyberpunk profile" width="100%" />
+  <img src="./assets/cyberpunk-neon.svg" alt="Willian Silva — desenvolvedor de software" width="100%" />
 </p>
 
-### // whoami
-
-desenvolvedor de software e estudante de sistemas de informação na universidade de são paulo (usp). atuo em aplicações web, apis e soluções digitais, no frontend e no backend. gosto de entender os problemas, estruturar soluções e transformar necessidades em sistemas funcionais.
-
-### // currently
-
-- desenvolvendo aplicações internas e soluções digitais na bayer crop science
-- trabalhando no weed-eye: dados agronômicos, imagens de drones e avaliações de campo
-- estudando sistemas de informação na usp
-
-### // experiência
-
-**estagiário em engenharia de software | bayer crop science**
-
-atuação no desenvolvimento de aplicações internas e soluções digitais para o contexto agrícola.
-
-participação no desenvolvimento do weed-eye, uma aplicação para visualização de dados agronômicos, análise de imagens de drones e acompanhamento de avaliações de campo.
-
-desenvolvimento de interfaces, integração com apis, modelagem de dados e utilização de serviços em nuvem.
-
-### // stack.tecnológica
-
-**frontend**
-
-`react` · `typescript` · `javascript` · `vite` · `next.js` · `tailwindcss` · `radix ui`
-
-**backend**
-
-`node.js` · `nestjs` · `python` · `fastapi` · `sqlalchemy` · `pydantic`
-
-**banco de dados**
-
-`postgresql` · `prisma` · `asyncpg` · `alembic`
-
-**cloud & devops**
-
-`aws` · `s3` · `ec2` · `ecr` · `ecs` · `docker` · `terraform` · `nginx` · `github actions`
-
-**ferramentas & bibliotecas**
-
-`git` · `sonarqube` · `insomnia` · `react query` · `leaflet` · `maplibre` · `deck.gl`
-
-### // projetos
-
-**weed-eye | bayer crop science**
-
-aplicação interna para análise de informações agronômicas, visualização de imagens de drones, mapas e avaliações de campo.
-
-**mudafacil**
-
-aplicação web desenvolvida com react, typescript, node.js e postgresql.
-
-**landing page | beatriz johary**
-
-desenvolvimento de landing page utilizando next.js, react, typescript e tailwind css.
-
-[explorar meus repositórios](https://github.com/WillDevGit?tab=repositories)
-
-### // práticas.de.engenharia
-
-desenvolvimento de apis e integração entre sistemas.
-
-modelagem de bancos de dados relacionais.
-
-organização e reutilização de componentes.
-
-separação de responsabilidades e código limpo.
-
-versionamento e colaboração com git.
-
-### // github.stats
+<h1 align="center">Willian Silva</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=WillDevGit&show_icons=true&theme=synthwave&hide_border=true" height="160" alt="github stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=WillDevGit&layout=compact&theme=synthwave&hide_border=true" height="160" alt="top langs" />
+  <strong>Desenvolvedor de software</strong><br />
+  Sistemas de Informação · Universidade de São Paulo (USP)
 </p>
 
-### // contact
+<p align="center">
+  <a href="https://github.com/WillDevGit">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/willian-silva-b31941223">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-[github.com/WillDevGit](https://github.com/WillDevGit) · [linkedin.com/in/willian-silva-b31941223](https://linkedin.com/in/willian-silva-b31941223)
+---
+
+## Sobre
+
+Sou desenvolvedor de software e estudante de Sistemas de Informação na USP. Trabalho com aplicações web, APIs e soluções digitais, no front-end e no back-end.
+
+Gosto de entender o problema, estruturar a solução e entregar sistemas organizados, funcionais e fáceis de evoluir.
+
+Atualmente estou como estagiário em Engenharia de Software na Bayer Crop Science, no produto Weed-Eye — visualização de dados agronômicos, imagens de drones e avaliações de campo.
+
+---
+
+## Experiência
+
+### Estagiário em Engenharia de Software — Bayer Crop Science
+
+Desenvolvimento de aplicações internas e soluções digitais para o contexto agrícola.
+
+- Participação no **Weed-Eye**, aplicação para visualização de dados agronômicos, análise de imagens de drones e acompanhamento de avaliações de campo
+- Desenvolvimento de interfaces, integração com APIs, modelagem de dados e uso de serviços em nuvem
+
+---
+
+## Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,nextjs,tailwind,nodejs,nestjs,python,fastapi,postgres,prisma,aws,docker,terraform,nginx,git,githubactions&perline=9" alt="Tecnologias" />
+</p>
+
+| Área | Ferramentas |
+| --- | --- |
+| Front-end | React, TypeScript, JavaScript, Vite, Next.js, Tailwind CSS, Radix UI |
+| Back-end | Node.js, NestJS, Python, FastAPI, SQLAlchemy, Pydantic |
+| Dados | PostgreSQL, Prisma, asyncpg, Alembic |
+| Nuvem | AWS (S3, EC2, ECR, ECS), Docker, Terraform, Nginx, GitHub Actions |
+| Outras | Git, SonarQube, Insomnia, React Query, Leaflet, MapLibre, deck.gl |
+
+---
+
+## Projetos
+
+| Projeto | Descrição |
+| --- | --- |
+| **Weed-Eye** — Bayer Crop Science | Aplicação interna para análise agronômica, imagens de drones, mapas e avaliações de campo |
+| **mudaFacil** | Aplicação web com React, TypeScript, Node.js e PostgreSQL |
+| **Landing page — Beatriz Johary** | Página institucional com Next.js, React, TypeScript e Tailwind CSS |
+
+<p align="center">
+  <a href="https://github.com/WillDevGit?tab=repositories">Ver repositórios no GitHub</a>
+</p>
+
+---
+
+## Práticas de engenharia
+
+- APIs e integração entre sistemas
+- Modelagem de bancos de dados relacionais
+- Componentes reutilizáveis e código organizado
+- Separação de responsabilidades
+- Versionamento e colaboração com Git
+
+---
+
+## Estatísticas
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=WillDevGit&show_icons=true&locale=pt-br&hide_border=true&bg_color=08001F&title_color=00FFE7&icon_color=FF00D9&text_color=E8E8F0&ring_color=FF00D9"
+    alt="Estatísticas do GitHub"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=WillDevGit&layout=donut&locale=pt-br&hide_border=true&bg_color=08001F&title_color=00FFE7&text_color=E8E8F0&langs_count=6"
+    alt="Linguagens mais usadas"
+    height="180"
+  />
+</p>
+
+---
+
+## Contato
+
+<p align="center">
+  <a href="https://github.com/WillDevGit">github.com/WillDevGit</a>
+  ·
+  <a href="https://linkedin.com/in/willian-silva-b31941223">linkedin.com/in/willian-silva-b31941223</a>
+</p>

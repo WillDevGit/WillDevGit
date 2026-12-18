@@ -22,11 +22,7 @@
 
 ## Sobre
 
-Sou desenvolvedor de software e estudante de Sistemas de Informação na USP. Trabalho com aplicações web, APIs e soluções digitais, no front-end e no back-end.
-
-Gosto de entender o problema, estruturar a solução e entregar sistemas organizados, funcionais e fáceis de evoluir.
-
-Atualmente estou como estagiário em Engenharia de Software na Bayer Crop Science, no produto Weed-Eye — visualização de dados agronômicos, imagens de drones e avaliações de campo.
+Estudante de Sistemas de Informação na USP e desenvolvedor de software. Atualmente, atuo como estagiário em Engenharia de Software na Bayer Crop Science, desenvolvendo soluções digitais para o agronegócio.
 
 ---
 
@@ -36,9 +32,9 @@ Atualmente estou como estagiário em Engenharia de Software na Bayer Crop Scienc
 
 Desenvolvimento de aplicações internas e soluções digitais para o contexto agrícola.
 
-- Participação no **Weed-Eye**, aplicação para visualização de dados agronômicos, análise de imagens de drones e acompanhamento de avaliações de campo
-- Desenvolvimento de interfaces, integração com APIs, modelagem de dados e uso de serviços em nuvem
+- **FieldVision** : Criei uma ferramenta de análise agronômica que permite visualizar imagens de drones georreferenciadas diretamente no mapa, relacionando-as a fazendas e talhões. A ferramenta possibilita que usuários avaliem as imagens, registrem ocorrências e gerem relatórios com informações como mapas de aplicação, dados climáticos e análises de campo.
 
+- **Bayer Directo**: Atuei na construção da plataforma, desenvolvendo funcionalidades para cadastro, edição e consulta de produtores e RTVs, filtros e visualização de informações georreferenciadas de fazendas e talhões. Também trabalhei na implementação de APIs, modelagem de dados e integração entre os serviços da aplicação.
 ---
 
 ## Tecnologias
